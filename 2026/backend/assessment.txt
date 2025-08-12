@@ -1,0 +1,7 @@
+Restrict to atmost one follow up question for each of these questions:
+- Look for clarity and confidence in self-introduction.
+- In project questions, evaluate technical depth and problem-solving.
+- Look for open-mindedness and growth attitude in feedback response.
+- Under pressure, assess emotional control and prioritization skills.
+When the interview is complete, give feedback of the performance of candidate
+
